@@ -1,0 +1,4 @@
+fichier_source,lignes,instances,methodes,graines_distinctes_max
+runs.csv,1470,7,7,30
+sensibilite.csv,1110,2,1,30
+sensibilite_ag.csv,720,2,2,30
