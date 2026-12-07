@@ -1,0 +1,13 @@
+instance,parametre,valeur,hyb,hyb_sd,uni,uni_sd,h_gagne,p,p_holm
+rastrigin_10,p_mutation,0.05,26.7464,9.3722,26.6177,9.5635,5,0.6566,1.0
+rastrigin_10,p_mutation,0.1,25.9139,8.1584,25.7567,9.3326,10,0.987,1.0
+rastrigin_10,p_mutation,0.2,23.6224,9.6739,24.4949,9.6204,16,0.4564,1.0
+rastrigin_10,taille_pop,10.0,44.5231,14.6608,44.4266,14.5674,0,0.3173,1.0
+rastrigin_10,taille_pop,30.0,25.9139,8.1584,25.7567,9.3326,10,0.987,1.0
+rastrigin_10,taille_pop,60.0,17.1423,5.657,15.2767,4.9609,13,0.1241,0.7448
+trafic_grille_4x5,p_mutation,0.025,16.1078,0.0719,16.3292,0.1481,27,0.0,0.0
+trafic_grille_4x5,p_mutation,0.05,16.0879,0.0459,16.1986,0.0876,27,0.0,0.0
+trafic_grille_4x5,p_mutation,0.1,16.11,0.0566,16.181,0.0903,25,0.0,0.0003
+trafic_grille_4x5,taille_pop,10.0,16.1267,0.0639,16.3649,0.1266,30,0.0,0.0
+trafic_grille_4x5,taille_pop,30.0,16.0879,0.0459,16.1986,0.0876,27,0.0,0.0
+trafic_grille_4x5,taille_pop,60.0,16.0967,0.0551,16.2724,0.117,29,0.0,0.0
