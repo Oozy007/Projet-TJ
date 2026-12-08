@@ -1,4 +1,6 @@
-# Partie C : AG hybride (algorithme et jeu)
+# Ceci est le projet de Théorie des Jeux pour le Master 2 IV, réalisé par le Groupe 18
+
+## Partie C : AG hybride (algorithme et jeu)
 
 Python 3.8+ et NumPy. Les commandes se lancent depuis ce dossier.
 
@@ -35,7 +37,7 @@ Python 3.8+ et NumPy. Les commandes se lancent depuis ce dossier.
 | B.5      | plancher puis renormalisation          | `jeu.appliquer_plancher`         |
 | B.6      | pseudo-code, balayage tous les K       | `executer`, `balayage`           |
 
-## Interprétations (là où le texte ne suffit pas) : à valider par la personne 1
+## Remarques
 
 1. **π̄ est défini de façon circulaire** (π(s) = π̄ si s n'est pas utilisée, et π̄
    dépend de π(s)). Solution cohérente avec les deux définitions :
@@ -57,34 +59,3 @@ Python 3.8+ et NumPy. Les commandes se lancent depuis ce dossier.
    même récompense π, p_min = ε0, Q initial = 1, β = 0,3. À ajouter au rapport.
 8. `unique_zero` ne mute jamais : c'est un témoin « sans mutation ».
    `replicateur_seul` (sans balayage) sert à séparer les deux apports du jeu.
-
-## Points à corriger ou discuter dans les parties A et B
-
-- **Plancher** : après renormalisation, x_i(s) peut être un peu sous ε0.
-  Écrire « plancher avant renormalisation ».
-- **Positivité (B.5)** : avec η = 1, le facteur peut valoir 0 ; il est
-  « positif ou nul ».
-- **Φ et F diffèrent** : Φ somme les D_i sans les poids ω_i et ajoute le
-  couplage. Maximiser Φ ne revient donc pas forcément à minimiser F.
-- **Potentiel exact** : prouvé seulement si D_i ne dépend que de g_i (B.7).
-  Avec un vrai simulateur, la garantie de convergence ne s'applique plus telle quelle.
-- **Échelle de α** : c_ij ≤ 1 alors que D_i est en secondes. Avec α ≤ 2, le couplage
-  risque d'être négligeable. Tester des valeurs plus grandes ou mettre D_i à l'échelle.
-- **Partie A** : le sujet demande au moins trois approches combinant jeu et
-  métaheuristique (ou voisines). D'après leur description en A.4, Foy et al.
-  n'utilisent pas de jeu et Abdelghaffar et Rakha pas de métaheuristique.
-  Ajouter des travaux qui combinent les deux. Références non vérifiées ici.
-
-## Brancher le vrai simulateur de trafic
-
-`ProblemeJouet` n'est **pas** le modèle de trafic. Créer une classe :
-
-    class ProblemeTrafic(Probleme):
-        def __init__(self):
-           super().__init__(n, g_min, g_max, aretes, poids=trafic_par_intersection)
-
-        def retards(self, g):
-            return D   # tableau de taille n, une seule simulation
-
-puis `lancer("hybride", ProblemeTrafic(), Config(), graine=0)`.
-Pour une autre famille (B.8), `retards` doit aussi donner une valeur par dimension.
